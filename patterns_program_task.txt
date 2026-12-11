@@ -1,0 +1,337 @@
+ pattern -1 )
+  1 2 3 
+  1 2 3 
+  1 2 3 
+
+package patterns_program_task;
+
+public class print_123_123_123 {
+public static void main(String[] args) {
+
+
+	
+  for(int i =1;i<=3;i++) {
+	  for(int j =1;j<=3;j++) {
+		  System.out.print(j+" ");
+		  
+	  }
+	  System.out.println();
+	  
+  }  
+  }
+}
+
+-----------------------------------------------------------------------------
+1 1 1 
+2 2 2 
+3 3 3 
+
+package patterns_program_task;
+
+public class print_111_222_333 {
+public static void main(String[] args) {
+      for(int i =1;i<=3;i++) {
+	     for(int j =1;j<=3;j++) {
+		  System.out.print(i+" ");
+		  
+	     }
+	  System.out.println();
+	  
+  }  
+  }
+}
+
+
+-----------------------------------------------------------------------------
+1 1 1 
+3 3 3 
+5 5 5 
+
+package patterns_program_task;
+
+public class print_111_333_555 {
+public static void main(String[] args) {
+
+	for(int i =1;i<=5;i=i+2) {
+		
+		for(int j=1;j<=3;j++) {
+			
+			System.out.print(i+ " ");
+			
+		}
+		System.out.println();
+		
+	}
+}
+}
+-----------------------------------------------------------------------------
+1 3 5 7 9 
+1 3 5 7 9 
+1 3 5 7 9 
+
+package patterns_program_task;
+
+public class print_13579_13579_13579 {
+public static void main(String[] args) {
+	for(int i =1;i<=3;i++) {
+		for(int j = 1;j<=10;j=j+2) {
+			System.out.print(j+ " ");
+			
+		}
+		System.out.println();
+		
+	}
+}
+}
+-----------------------------------------------------------------------------
+5 4 3 2 1
+5 4 3 2 1
+5 4 3 2 1
+5 4 3 2 1
+5 4 3 2 1
+
+package patterns_program_task;
+
+public class print_54321_54321_54321 {
+public static void main(String[] args) {
+   for(int i =5;i>=1;i--) {
+	   for(int j =5;j>=1;j--) {
+		   System.out.print(j+ " ");
+		   
+	   }
+	   System.out.println();
+	   
+   }
+	
+}
+}
+-----------------------------------------------------------------------------
+5 5 5 5 5
+4 4 4 4 4
+3 3 3 3 3
+2 2 2 2 2
+1 1 1 1 1
+
+package patterns_program_task;
+
+public class print_5555_4444_3333_2222_1111 {
+public static void main(String[] args) {
+	for(int i =5;i>=1;i--) {
+		for(int j =5;j>=1;j--) {
+			System.out.print(i+ " ");
+		}
+		System.out.println();
+	}
+	
+}
+}
+-----------------------------------------------------------------------------
+
+A  B  C  D  E  
+A  B  C  D  E  
+A  B  C  D  E  
+
+package patterns_program_task;
+
+public class print_ABCDE_ABCDE_ABCDE {
+public static void main(String[] args) {
+	for(int i =1;i<=5;i++) {
+		for(int j =1;j<=5;j++) {
+			System.out.print((char)(j+64)+ " ");//for capital
+//			System.out.print((char)(j+96)+ " ");//for small letters
+		}
+		System.out.println();
+	}
+}
+}
+-----------------------------------------------------------------------------
+a  b  c  
+a  b  c  
+a  b  c 
+
+package patterns_program_task;
+
+public class print_abc_abc_abc_abc {
+public static void main(String[] args) {
+	for(int i =1 ;i<=3;i++) {
+		for(int j =1;j<=3;j++) {
+			System.out.print((char)(j+96)+ " ");
+		}
+		System.out.println();
+		
+	}
+}
+}
+-----------------------------------------------------------------------------
+
+1 2 3 * * * 7 8 9 
+1 2 3 * * * 7 8 9 
+1 2 3 * * * 7 8 9 
+
+package patterns_program_task;
+
+public class print_123___789_123___789_123___789 {
+public static void main(String[] args) {
+	for(int i =1;i<=3;i++) {
+		for(int j =1;j<=9;j++) {
+			if(j==4 || j==5|| j==6)
+			System.out.print(" * " );
+			else
+			System.out.print(j+" ");
+			
+			
+		}
+		System.out.println();
+		
+		
+		
+	}
+}
+}
+-----------------------------------------------------------------------------
+1 2 3 * * * 7 8 9 
+1 2 3 * @ * 7 8 9 
+1 2 3 * * * 7 8 9 
+package patterns_program_task;
+
+public class print_at_the_rateincenter {
+public static void main(String[] args) {
+	for(int i =1;i<=3;i++) {
+		for(int j = 1;j<=9;j++) {
+			if( j ==4  || j==6)
+				System.out.print(" * ");
+			else if(i==2 && j ==5)
+				System.out.print(" @ ");
+			else if (j==5)
+				System.out.print(" * ");
+			else 
+			System.out.print(j+ " ");
+		}
+		System.out.println();
+	}
+}
+}
+-----------------------------------------------------------------------------
+@ @ @ @ @ 
+@ * * * @ 
+@ * * * @ 
+@ * * * @ 
+@ @ @ @ @ 
+
+package patterns_program_task;
+
+public class prit_all_foru_side_athrerete_andmiddle_print_hash {
+public static void main(String[] args) {
+	 for(int i = 1; i <= 5; i++) {
+
+         for(int j = 1; j <= 5; j++) {
+
+             if(i == 1 || i == 5 || j == 1 || j == 5)
+                 System.out.print("@ ");
+
+             else
+                 System.out.print("* ");
+         }
+
+         System.out.println();
+     }
+}
+}
+-----------------------------------------------------------------------------
+
+# # @ # # 
+# * @ * # 
+@ @ @ @ @ 
+# * @ * # 
+# # @ # #
+
+package patterns_program_task;
+
+public class hash_attherate_cobine_program {
+public static void main(String[] args) {
+	for(int i =1;i<=5;i++) {
+		for(int j =1 ;j<=5;j++) {
+			if(i==3 || j==3 )
+			System.out.print(" @ ");
+			else
+				System.out.print(" # ");
+			
+		}
+		System.out.println();
+		
+	}
+}
+}
+-----------------------------------------------------------------------------
+# # # # # 
+# * * * # 
+# * @ * # 
+# * * * # 
+# # # # # 
+
+package patterns_program_task;
+
+public class PROGRAM_13 {
+public static void main(String[] args) {
+	 for(int i = 1; i <= 5; i++) {
+
+         for(int j = 1; j <= 5; j++) {
+
+             if(i == 1 || i == 5 || j == 1 || j == 5)
+                 System.out.print("# ");
+             else if(i ==3 && j==3)
+            	 System.out.print("@ ");
+             else
+                 System.out.print("* ");
+         }
+
+         System.out.println();
+     }
+}
+}
+-----------------------------------------------------------------------------
+# * * * * 
+* # * * * 
+* * # * * 
+* * * # * 
+* * * * # 
+
+package patterns_program_task;
+
+public class program_14 {
+public static void main(String[] args) {
+	for(int i =1;i<=5;i++) {
+		for(int j =1;j<=5;j++) {
+			if(i==j )
+				System.out.print("# ");
+			else 
+			System.out.print("* ");
+		}
+	System.out.println();
+}
+}
+}
+-----------------------------------------------------------------------------
+
+package patterns_program_task;
+
+public class program_15 {
+public static void main(String[] args) {
+	for(int i=1 ;i<=5;i++) {
+		for(int j =1;j<=5;j++) {
+//			if((i + j == 6){
+				 if(i + j == 6) {
+				System.out.print("# ");
+			}
+			else
+			System.out.print("* ");
+		}
+		System.out.println();
+	}
+}
+}
+* * * * # 
+* * * # * 
+* * # * * 
+* # * * * 
+# * * * * 
